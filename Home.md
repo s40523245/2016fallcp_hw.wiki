@@ -35,18 +35,38 @@ w6
 
 leo程式
 
-CTRL+U可向上移動
+CTRL+U向上移動
 
-CTRL+D可向下移動
+CTRL+D向下移動
 
-CTRL+B可執行
+CTRL+R向右移動
+
+CTRL+L向左移動
+
+CTRL+B執行
 
 CTRL+I增加子節點
-
-CTRL+R向右
-
-CTRL+L向左
 
 w7
 
 課程網頁簡報:https://mdecourse.github.io/2016fallcpa/#/
+
+打開mini2016fall打開start.bat打上git clone+網址=把網址上的東西載到電腦裡
+
+分支=git branch
+
+data3 = open("w6_group.txt").read()
+
+print(data3)
+
+group = data3.splitlines()
+
+1#print(len(group))
+
+result_g = []
+
+registered = []
+
+for line in group: #去除每一行最後的空白成員
+
+sline = line.split(",")
