@@ -70,3 +70,36 @@ registered = []
 for line in group: #去除每一行最後的空白成員
 
 sline = line.split(",")
+
+w10
+
+Leo Editor:一種用Python寫的程式編輯器，可用樹狀架構處理資料
+
+樹狀架構:分門別列
+
+Brython 繪圖
+
+繪圖流程,導入資料庫,啟動,然後引用各種模組開始繪圖
+
+github 近端改版
+
+git clone 自己及參考的倉儲網址
+
+cd 自己資料夾名稱
+
+git branch 確認分支
+
+git checkout 分支名稱 變更分支
+
+git add -A
+
+git config --global user.name "可自訂名稱"
+
+git config --global user.email "辦git的電子信箱"
+
+git commit -m "可自訂名稱"
+
+git push輸入電子信箱再,輸入git密碼
+
+上傳完成
+
